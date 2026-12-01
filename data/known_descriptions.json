@@ -1190,5 +1190,29 @@
     "dateNote": "屈臣氏最新活動",
     "dateType": "ongoing",
     "category": "折扣優惠"
+  },
+  "2c0b6f423f5371fb": {
+    "title": "週三 $99 POYA COUPON",
+    "desc": "線上買獨家 / 週三 / $99 / POYA COUPON / $190 / SHIPPINGFREE",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "64162299320d2a76": {
+    "title": "單筆滿$1,100 POYA迷你系列 POYA寶雅",
+    "desc": "線上買獨家 / 12/02-01/05 / 單筆滿$1,100 / POYA迷你系列 / POYA寶雅 / 迷你瞒物籃/迷你拒馬 / （兩款隨機贈送，數量有限，送完為止） / 選門市取貨",
+    "date": "2026/12/02 - 2026/01/05",
+    "dateNote": "短期快閃 / 即將截止",
+    "dateType": "urgent",
+    "category": "滿額贈禮"
+  },
+  "e7b4c4534061ff89": {
+    "title": "SNUGGLE Hello， 冬日",
+    "desc": "線上買獨家 / SNUGGLE / Hello， / 冬日 / weryday Joy / 好感生活 / 最高回饋 / 王題商品滿",
+    "date": "2026/12/02 - 2026/12/15",
+    "dateNote": "寶雅最新活動",
+    "dateType": "dated",
+    "category": "折扣優惠"
   }
 }
