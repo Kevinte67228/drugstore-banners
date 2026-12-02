@@ -1,38 +1,26 @@
 {
-  "date": "2026-12-01",
-  "updated_at": "2026-12-01 09:00",
-  "count": 48,
+  "date": "2026-12-02",
+  "updated_at": "2026-12-02 03:25",
+  "count": 37,
   "sigs": [
-    "0f7ec9575b74b0b8",
     "12749cc00e00b5f4",
     "12f6a90c7007e325",
-    "1cdb59be4d3a66ae",
-    "2184f9969247b663",
+    "2c0b6f423f5371fb",
     "35b6f5ca333c94fd",
     "38f2b955af02d98d",
     "399ef1ecaa428c7e",
-    "51014a5944c78f6d",
-    "572e667b00a38c6c",
-    "57a900f5ab68da99",
     "604bfcfdafb459de",
+    "64162299320d2a76",
     "6bbc56a6d556b7d4",
-    "6c95e60f43148ec7",
-    "6e81c1bc1e38a194",
-    "729ad236c631f629",
     "7438a1d794158ea7",
     "745d450eef4084e1",
-    "74984bf4d3bb61f0",
-    "83b4752b04f97cef",
-    "84b8cec2a3cdede5",
     "8653ca393d594c59",
     "8a0cfbbdd6e03f81",
-    "92692cd96e6a2678",
     "93035b511615c7ba",
     "95c64de40c374409",
     "971d7590d278579c",
     "98c625a1dad6ed0d",
     "9b281a10e3880b98",
-    "9cb0a9774cf10ef5",
     "a4bf349fe5852d1b",
     "a9665de3f5baeffb",
     "ac03fbb68d409668",
@@ -45,6 +33,7 @@
     "c012bc1627ffc38c",
     "c3ec643e4e45c807",
     "cc7c4db1500d224d",
+    "cebb89f9da007504",
     "cosmed|https://bmai.app/0c8e2905",
     "cosmed|https://bmai.app/3ce2a59d",
     "cosmed|https://bmai.app/52c3b483",
@@ -58,21 +47,15 @@
     "cosmed|https://www.cosmed.com.tw/news_detail.aspx?id=3137",
     "de531ec8d6fefe41",
     "de72e9d725c8268e",
-    "e3dd728286e3193a",
+    "e7b4c4534061ff89",
     "f64e44580911108a",
     "fa4d7836ad62ad42",
     "fc4ac15ae6af3a0d",
-    "poya|https://www.poyabuy.com.tw/SalePage/Index/12265407",
-    "poya|https://www.poyabuy.com.tw/page/ANEWGLOWBEGINS",
-    "poya|https://www.poyabuy.com.tw/page/DailyEnergy",
-    "poya|https://www.poyabuy.com.tw/page/esthetic",
-    "poya|https://www.poyabuy.com.tw/site/2026opanchuusagi",
-    "poya|https://www.poyabuy.com.tw/v2/PromotionEngine/Detail/616638",
-    "poya|https://www.poyabuy.com.tw/v2/PromotionEngine/Detail/617299",
-    "poya|https://www.poyabuy.com.tw/v2/official/SalePageCategory/604760?sortMode=Sales",
+    "poya|https://www.poyabuy.com.tw/page/2612-1_StoreGiveaway",
+    "poya|https://www.poyabuy.com.tw/v2/ECoupon/List",
+    "poya|https://www.poyabuy.com.tw/v2/official/SalePageCategory/607124",
     "watsons|https://7x4.asw.tw/wcm26P12",
     "watsons|https://ebooking.watsons.com.tw/index",
-    "watsons|https://www.watsons.com.tw/all-brands/list/153583/%E9%87%8E%E7%8D%B8%E5%9C%8B",
     "watsons|https://www.watsons.com.tw/all-brands/list/164658/%E9%BA%A5%E7%95%B6%E5%8B%9E",
     "watsons|https://www.watsons.com.tw/ecoupon",
     "watsons|https://www.watsons.com.tw/flagship-darlie",
@@ -81,13 +64,9 @@
     "watsons|https://www.watsons.com.tw/p/BP_328975",
     "watsons|https://www.watsons.com.tw/promo-1111-discount-3",
     "watsons|https://www.watsons.com.tw/promo-1212-discount",
-    "watsons|https://www.watsons.com.tw/promo-betterbio",
-    "watsons|https://www.watsons.com.tw/promo-cde",
     "watsons|https://www.watsons.com.tw/promo-derma-1",
     "watsons|https://www.watsons.com.tw/promo-food-2",
     "watsons|https://www.watsons.com.tw/promo-hair-2",
-    "watsons|https://www.watsons.com.tw/promo-happyday",
-    "watsons|https://www.watsons.com.tw/promo-happyday-health",
     "watsons|https://www.watsons.com.tw/promo-health-3",
     "watsons|https://www.watsons.com.tw/promo-imember-main-1",
     "watsons|https://www.watsons.com.tw/promo-mainpromotion-1",
@@ -103,22 +82,6 @@
     {
       "store": "cosmed",
       "storeName": "康是美",
-      "sig": "95c64de40c374409",
-      "href_key": "cosmed|https://bmai.app/0c8e2905",
-      "img_rel": "images/cosmed_02.jpg",
-      "title": "週週好給 挑戰超低價 網購",
-      "desc": "週週好給 / 挑戰超低價 / 網購 / 限定 / 中康是美網購 / 2款任選 / 直降 / 48折",
-      "date": "依官網公告",
-      "dateNote": "康是美最新活動",
-      "dateType": "ongoing",
-      "category": "折扣優惠",
-      "href": "https://bmai.app/0c8e2905",
-      "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "cosmed",
-      "storeName": "康是美",
       "sig": "8a0cfbbdd6e03f81",
       "href_key": "cosmed|https://bmai.app/8c79cbd9",
       "img_rel": "images/cosmed_01.jpg",
@@ -130,7 +93,23 @@
       "category": "折扣優惠",
       "href": "https://bmai.app/8c79cbd9",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
+    },
+    {
+      "store": "cosmed",
+      "storeName": "康是美",
+      "sig": "95c64de40c374409",
+      "href_key": "cosmed|https://bmai.app/0c8e2905",
+      "img_rel": "images/cosmed_02.jpg",
+      "title": "週週好給 挑戰超低價 網購",
+      "desc": "週週好給 / 挑戰超低價 / 網購 / 限定 / 中康是美網購 / 2款任選 / 直降 / 48折",
+      "date": "依官網公告",
+      "dateNote": "康是美最新活動",
+      "dateType": "ongoing",
+      "category": "折扣優惠",
+      "href": "https://bmai.app/0c8e2905",
+      "is_new": false,
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -146,7 +125,7 @@
       "category": "折扣優惠",
       "href": "https://bmai.app/e8149d78",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -162,7 +141,7 @@
       "category": "滿額贈禮",
       "href": "https://bmai.app/75d0cf15",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -178,7 +157,7 @@
       "category": "滿額贈禮",
       "href": "https://bmai.app/90c0d765",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -194,7 +173,7 @@
       "category": "折扣優惠",
       "href": "https://bmai.app/52dcb7fc",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -210,7 +189,7 @@
       "category": "折扣優惠",
       "href": "https://bmai.app/3ce2a59d",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -226,7 +205,7 @@
       "category": "折扣優惠",
       "href": "https://bmai.app/52c3b483",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -242,7 +221,7 @@
       "category": "精選活動",
       "href": "https://www.cosmed.com.tw/news_detail.aspx?id=1848",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -258,7 +237,7 @@
       "category": "折扣優惠",
       "href": "https://bmai.app/c1dabe1e",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "cosmed",
@@ -274,247 +253,71 @@
       "category": "抽獎活動",
       "href": "https://www.cosmed.com.tw/news_detail.aspx?id=3137",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "poya",
       "storeName": "寶雅",
-      "sig": "84b8cec2a3cdede5",
-      "href_key": "poya|https://www.poyabuy.com.tw/page/esthetic",
+      "sig": "2c0b6f423f5371fb",
+      "href_key": "poya|https://www.poyabuy.com.tw/v2/ECoupon/List",
       "img_rel": "images/poya_01.jpg",
-      "title": "雙效美寧翅 主題商品 滿額天天享",
-      "desc": "線上買獨家 / 雙效美寧翅 / 主題商品 / 滿額天天享 / 88折 / OREAL / 滿額金喜 DUO DUO< / 11.25-12.01",
-      "date": "2026/11/25 - 2026/12/01",
-      "dateNote": "短期快閃 / 即將截止",
-      "dateType": "urgent",
-      "category": "折扣優惠",
-      "href": "https://www.poyabuy.com.tw/page/esthetic",
+      "title": "週三 $99 POYA COUPON",
+      "desc": "線上買獨家 / 週三 / $99 / POYA COUPON / $190 / SHIPPINGFREE",
+      "date": "依官網公告",
+      "dateNote": "寶雅最新活動",
+      "dateType": "ongoing",
+      "category": "精選活動",
+      "href": "https://www.poyabuy.com.tw/v2/ECoupon/List",
       "is_new": true,
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-02"
     },
     {
       "store": "poya",
       "storeName": "寶雅",
-      "sig": "74984bf4d3bb61f0",
-      "href_key": "poya|https://www.poyabuy.com.tw/page/DailyEnergy",
-      "img_rel": "images/poya_03.jpg",
-      "title": "元氣保健 聯合慶 指定醫美商品",
-      "desc": "線上買獨家 / 元氣保健 / 聯合慶 / 指定醫美商品 / 最高享 / 超殺現折 ＄111 / 12% / 滿額金喜 DUO DUO",
-      "date": "2026/11/04 - 2026/12/01",
-      "dateNote": "短期快閃 / 即將截止",
-      "dateType": "urgent",
-      "category": "折扣優惠",
-      "href": "https://www.poyabuy.com.tw/page/DailyEnergy",
-      "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "poya",
-      "storeName": "寶雅",
-      "sig": "9cb0a9774cf10ef5",
-      "href_key": "poya|https://www.poyabuy.com.tw/v2/official/SalePageCategory/604760?sortMode=Sales",
-      "img_rel": "images/poya_04.jpg",
-      "title": "1.18-12.01 瘋黑五•狂歡溝 LANEIGE",
-      "desc": "線上買獨家 / 1.18-12.01 / 瘋黑五•狂歡溝 / LANEIGE / 主題商品滿$699 / 點數回饋 / 912% / KO+",
-      "date": "2026/1/18 - 2026/12/01",
-      "dateNote": "短期快閃 / 即將截止",
-      "dateType": "urgent",
-      "category": "折扣優惠",
-      "href": "https://www.poyabuy.com.tw/v2/official/SalePageCategory/604760?sortMode=Sales",
-      "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "poya",
-      "storeName": "寶雅",
-      "sig": "e3dd728286e3193a",
-      "href_key": "poya|https://www.poyabuy.com.tw/site/2026opanchuusagi",
+      "sig": "64162299320d2a76",
+      "href_key": "poya|https://www.poyabuy.com.tw/page/2612-1_StoreGiveaway",
       "img_rel": "images/poya_02.jpg",
-      "title": "光诈全開軟菲怎 POYA×褲褲兔绿上買獨家活動 最後倒數～12/01止 褲褲免獨家聯名商",
-      "desc": "光诈全開軟菲怎 / POYA×褲褲兔绿上買獨家活動 / 最後倒數～12/01止 褲褲免獨家聯名商品（免費換 / GKAWAISOUN ！ / R&E Asia",
-      "date": "依官網公告",
-      "dateNote": "寶雅最新活動",
-      "dateType": "ongoing",
-      "category": "精選活動",
-      "href": "https://www.poyabuy.com.tw/site/2026opanchuusagi",
-      "is_new": false,
-      "first_seen": "2026-11-30"
-    },
-    {
-      "store": "poya",
-      "storeName": "寶雅",
-      "sig": "51014a5944c78f6d",
-      "href_key": "poya|https://www.poyabuy.com.tw/page/ANEWGLOWBEGINS",
-      "img_rel": "images/poya_05.jpg",
-      "title": "Relove A NEN GLOW BEGINS 全效煥膚盛典",
-      "desc": "線上買獨家 / Relove / A NEN GLOW BEGINS / 全效煥膚盛典 / 指定醫美商品 / 滿額 / 號$100 / COLPON",
-      "date": "依官網公告",
-      "dateNote": "寶雅最新活動",
-      "dateType": "ongoing",
+      "title": "單筆滿$1,100 POYA迷你系列 POYA寶雅",
+      "desc": "線上買獨家 / 12/02-01/05 / 單筆滿$1,100 / POYA迷你系列 / POYA寶雅 / 迷你瞒物籃/迷你拒馬 / （兩款隨機贈送，數量有限，送完為止） / 選門市取貨",
+      "date": "2026/12/02 - 2026/01/05",
+      "dateNote": "短期快閃 / 即將截止",
+      "dateType": "urgent",
       "category": "滿額贈禮",
-      "href": "https://www.poyabuy.com.tw/page/ANEWGLOWBEGINS",
-      "is_new": false,
-      "first_seen": "2026-11-30"
-    },
-    {
-      "store": "poya",
-      "storeName": "寶雅",
-      "sig": "6e81c1bc1e38a194",
-      "href_key": "poya|https://www.poyabuy.com.tw/SalePage/Index/12265407",
-      "img_rel": "images/poya_06.jpg",
-      "title": "商企_A區-1_鐘紡",
-      "desc": "Is na / HSM / ATE / TOKYO / NAN4 / 11.04凡購買凱婷絕美綻放睫毛膏 / 12.01聯名款NA系列商品 / ATExNAN",
-      "date": "依官網公告",
-      "dateNote": "寶雅最新活動",
-      "dateType": "ongoing",
-      "category": "精選活動",
-      "href": "https://www.poyabuy.com.tw/SalePage/Index/12265407",
-      "is_new": false,
-      "first_seen": "2026-11-30"
-    },
-    {
-      "store": "poya",
-      "storeName": "寶雅",
-      "sig": "0f7ec9575b74b0b8",
-      "href_key": "poya|https://www.poyabuy.com.tw/v2/PromotionEngine/Detail/616638",
-      "img_rel": "images/poya_07.jpg",
-      "title": "商企_A區-2_3CE",
-      "desc": "CE / 11/04-12/01 / STYLENANDA / 甜酷雙11粉潮魔幻派對 / ※買單色腮紅 / w滿$1099 / ※滿＄1599 / 原形腮紅刷組",
-      "date": "2026/11/04 - 2026/12/01",
-      "dateNote": "寶雅最新活動",
-      "dateType": "dated",
-      "category": "滿額贈禮",
-      "href": "https://www.poyabuy.com.tw/v2/PromotionEngine/Detail/616638",
-      "is_new": false,
-      "first_seen": "2026-11-30"
-    },
-    {
-      "store": "poya",
-      "storeName": "寶雅",
-      "sig": "729ad236c631f629",
-      "href_key": "poya|https://www.poyabuy.com.tw/v2/PromotionEngine/Detail/617299",
-      "img_rel": "images/poya_08.jpg",
-      "title": "79大指定口腔商品 11.04-12.01 滿$299",
-      "desc": "線上買獨家 / 79大指定口腔商品 / 11.04-12.01 / 滿$299 / 現折$30c原別） / 美白牙贴-温和型 / 保麗淨 / 牙套與維持罷適用，",
-      "date": "2026/11/04 - 2026/12/01",
-      "dateNote": "寶雅最新活動",
-      "dateType": "dated",
-      "category": "折扣優惠",
-      "href": "https://www.poyabuy.com.tw/v2/PromotionEngine/Detail/617299",
-      "is_new": false,
-      "first_seen": "2026-11-30"
-    },
-    {
-      "store": "watsons",
-      "storeName": "屈臣氏",
-      "sig": "572e667b00a38c6c",
-      "href_key": "watsons|https://www.watsons.com.tw/promo-happyday",
-      "img_rel": "images/watsons_02.jpg",
-      "title": "12.12 年終感謝祭 不限金額88折",
-      "desc": "12.12 / 年終感謝祭 / 不限金額88折 / 全站滿$1500（ / 現折$100 / 網路 / 限定",
-      "date": "依官網公告",
-      "dateNote": "屈臣氏最新活動",
-      "dateType": "ongoing",
-      "category": "折扣優惠",
-      "href": "https://www.watsons.com.tw/promo-happyday",
+      "href": "https://www.poyabuy.com.tw/page/2612-1_StoreGiveaway",
       "is_new": true,
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-02"
+    },
+    {
+      "store": "poya",
+      "storeName": "寶雅",
+      "sig": "e7b4c4534061ff89",
+      "href_key": "poya|https://www.poyabuy.com.tw/v2/official/SalePageCategory/607124",
+      "img_rel": "images/poya_03.jpg",
+      "title": "SNUGGLE Hello， 冬日",
+      "desc": "線上買獨家 / SNUGGLE / Hello， / 冬日 / weryday Joy / 好感生活 / 最高回饋 / 王題商品滿",
+      "date": "2026/12/02 - 2026/12/15",
+      "dateNote": "寶雅最新活動",
+      "dateType": "dated",
+      "category": "折扣優惠",
+      "href": "https://www.poyabuy.com.tw/v2/official/SalePageCategory/607124",
+      "is_new": true,
+      "first_seen": "2026-12-02"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
-      "sig": "83b4752b04f97cef",
+      "sig": "cebb89f9da007504",
       "href_key": "watsons|https://www.watsons.com.tw/service-bankdaybenefit",
-      "img_rel": "images/watsons_03.jpg",
-      "title": "週二刷 國泰世華卡 單筆滿NT$888",
-      "desc": "週二刷 / 國泰世華卡 / 單筆滿NT$888 / 送屈臣氏寵點數30,000點 / CUBE信用卡樂饗購再享④小樹點（信用卡）回饋 / （活動有條件限制，請詳國泰世華銀行官綱） / •實體門市最高3.3% / •網路商店及APP最高5.3%（需先領取CUBE App優惠券）",
+      "img_rel": "images/watsons_21.jpg",
+      "title": "玉山銀行 Unicard® 百變生活 由你開始",
+      "desc": "玉山銀行 / Unicard® / 百變生活 由你開始 / 週三 / 刷玉山信用卡單筆滿888元 / 送3萬點寵i點數（單筆不累送）",
       "date": "依官網公告",
       "dateNote": "屈臣氏最新活動",
       "dateType": "ongoing",
-      "category": "折扣優惠",
+      "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/service-bankdaybenefit",
       "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "watsons",
-      "storeName": "屈臣氏",
-      "sig": "6c95e60f43148ec7",
-      "href_key": "watsons|https://www.watsons.com.tw/promo-happyday-health",
-      "img_rel": "images/watsons_04.jpg",
-      "title": "瘋搶日限定 熱銷保健品 88折",
-      "desc": "瘋搶日限定 / 熱銷保健品 / 88折 / 台灣01 / 放金蘭含日 / Super Fish Oil / 85%濃縮魚油 / 挺立",
-      "date": "依官網公告",
-      "dateNote": "屈臣氏最新活動",
-      "dateType": "ongoing",
-      "category": "折扣優惠",
-      "href": "https://www.watsons.com.tw/promo-happyday-health",
-      "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "watsons",
-      "storeName": "屈臣氏",
-      "sig": "57a900f5ab68da99",
-      "href_key": "watsons|https://www.watsons.com.tw/ecoupon",
-      "img_rel": "images/watsons_05.jpg",
-      "title": "新客首購 最高 好康1",
-      "desc": "新客首購 / 最高 / 好康1 / 全站88折 / （部分商品除外。折價券数量有限，用完為止。】 / 網路 / 7折 / 限定",
-      "date": "依官網公告",
-      "dateNote": "屈臣氏最新活動",
-      "dateType": "ongoing",
-      "category": "折扣優惠",
-      "href": "https://www.watsons.com.tw/ecoupon",
-      "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "watsons",
-      "storeName": "屈臣氏",
-      "sig": "1cdb59be4d3a66ae",
-      "href_key": "watsons|https://www.watsons.com.tw/promo-cde",
-      "img_rel": "images/watsons_06.jpg",
-      "title": "｜折上折 下單選 門電送",
-      "desc": "｜折上折 / 下單選 / 門電送 / 1小時送達 / 最高7/7折 / 全站享88折 / 領神券滿千再折$120 / （滿$1000",
-      "date": "依官網公告",
-      "dateNote": "屈臣氏最新活動",
-      "dateType": "ongoing",
-      "category": "折扣優惠",
-      "href": "https://www.watsons.com.tw/promo-cde",
-      "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "watsons",
-      "storeName": "屈臣氏",
-      "sig": "2184f9969247b663",
-      "href_key": "watsons|https://www.watsons.com.tw/promo-betterbio",
-      "img_rel": "images/watsons_13.jpg",
-      "title": "好好生醫 獨家 全品項88折",
-      "desc": "好好生醫 / 屈臣氏 / 獨家 / 全品項88折 / CCOsmの / 2025 / ACID / 19合1",
-      "date": "依官網公告",
-      "dateNote": "屈臣氏最新活動",
-      "dateType": "ongoing",
-      "category": "折扣優惠",
-      "href": "https://www.watsons.com.tw/promo-betterbio",
-      "is_new": true,
-      "first_seen": "2026-12-01"
-    },
-    {
-      "store": "watsons",
-      "storeName": "屈臣氏",
-      "sig": "c3ec643e4e45c807",
-      "href_key": "watsons|https://7x4.asw.tw/wcm26P12",
-      "img_rel": "images/watsons_28.jpg",
-      "title": "12 7x4來店享",
-      "desc": "TUE / 週二 / 7x4會員來店享 / 丫美麗 / 商品2選1） / WED / 週三 / 1活力",
-      "date": "依官網公告",
-      "dateNote": "屈臣氏最新活動",
-      "dateType": "ongoing",
-      "category": "精選活動",
-      "href": "https://7x4.asw.tw/wcm26P12",
-      "is_new": true,
-      "first_seen": "2026-12-01"
+      "first_seen": "2026-12-02"
     },
     {
       "store": "watsons",
@@ -530,14 +333,14 @@
       "category": "精選活動",
       "href": "https://ebooking.watsons.com.tw/index",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "12f6a90c7007e325",
       "href_key": "watsons|https://www.watsons.com.tw/promo-mainpromotion-1",
-      "img_rel": "images/watsons_07.jpg",
+      "img_rel": "images/watsons_02.jpg",
       "title": "主檔 超派寵粉祭",
       "desc": "©Chrs / 超派寵粉祭 / 千件 / 混搭、 / 買1送1 / ※贈品以價低者計，數量有限，售完為止※ / Neu er / 超姐",
       "date": "依官網公告",
@@ -546,14 +349,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/promo-mainpromotion-1",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "b6472e04650e29e3",
       "href_key": "watsons|https://www.watsons.com.tw/promo-1212-discount",
-      "img_rel": "images/watsons_08.jpg",
+      "img_rel": "images/watsons_03.jpg",
       "title": "12.12 年終感謝祭 爆殺專區",
       "desc": "12.12 / 年終感謝祭 / 爆殺專區 / 3折起 / DR.WU / dermLabl / New / 超熱腰褲",
       "date": "依官網公告",
@@ -562,14 +365,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/promo-1212-discount",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "12749cc00e00b5f4",
       "href_key": "watsons|https://www.watsons.com.tw/promo-health-3",
-      "img_rel": "images/watsons_09.jpg",
+      "img_rel": "images/watsons_04.jpg",
       "title": "保健食品",
       "desc": "保健食品 / 滿$1200 / 滿$2000再送 / $100 / 屈臣氏廚房紙巾6捲入 / 商品提貨券 / 單筆不累送，贈品數量有限，送完為止 / ROBIOTIC",
       "date": "依官網公告",
@@ -578,14 +381,14 @@
       "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/promo-health-3",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "745d450eef4084e1",
       "href_key": "watsons|https://www.watsons.com.tw/promo-derma-1",
-      "img_rel": "images/watsons_10.jpg",
+      "img_rel": "images/watsons_05.jpg",
       "title": "醫美護膚 Derma",
       "desc": "醫美水光養虞街 / 醫美/護膚（含防曬） / 滿$599號 / 滿$999顆 / $100$2001 / （$50*2張） / （已含$599送$100） / 部分商品除外。單筆不累選。",
       "date": "依官網公告",
@@ -594,14 +397,14 @@
       "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/promo-derma-1",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "afb36630851b4ce2",
       "href_key": "watsons|https://www.watsons.com.tw/promo-skin-1",
-      "img_rel": "images/watsons_11.jpg",
+      "img_rel": "images/watsons_06.jpg",
       "title": "醫美護膚SKIN",
       "desc": "_季保養攻略 / 醫美/護膚（含防曬） / 滿$599顆 / 滿$999顆 / $100 / $200 / （$50*2張） / （巴含$599送$100）",
       "date": "依官網公告",
@@ -610,14 +413,14 @@
       "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/promo-skin-1",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "ac03fbb68d409668",
       "href_key": "watsons|https://www.watsons.com.tw/promo-nondemo-1",
-      "img_rel": "images/watsons_12.jpg",
+      "img_rel": "images/watsons_07.jpg",
       "title": "開架彩妝2件77折… 滿S699 小沃",
       "desc": "開架彩妝2件77折… / 滿S699 / 小沃 / KINGJUN / 梳勾以壓克力 / 鏡梳組 / 蠢免款/愛心款 / （市值$299）",
       "date": "依官網公告",
@@ -626,14 +429,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/promo-nondemo-1",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "35b6f5ca333c94fd",
       "href_key": "watsons|https://www.watsons.com.tw/promo-food-2",
-      "img_rel": "images/watsons_14.jpg",
+      "img_rel": "images/watsons_08.jpg",
       "title": "年末好美味上桌 同享寵i點數回饋 警食天堂",
       "desc": "年末好美味上桌 / 同享寵i點數回饋 / 警食天堂 / 王品 / CHA夏 / MO募 / NIX尼 / 青/花驕®",
       "date": "依官網公告",
@@ -642,14 +445,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/promo-food-2",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "8653ca393d594c59",
       "href_key": "watsons|https://www.watsons.com.tw/all-brands/list/164658/%E9%BA%A5%E7%95%B6%E5%8B%9E",
-      "img_rel": "images/watsons_15.jpg",
+      "img_rel": "images/watsons_09.jpg",
       "title": "261008    票券 麥當勞",
       "desc": "变當勞 / 即享券開賣啦！ / 即買即用超方便 / ※同享龍i會員回饋 / GCaroalh",
       "date": "依官網公告",
@@ -658,14 +461,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/all-brands/list/164658/%E9%BA%A5%E7%95%B6%E5%8B%9E",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "fc4ac15ae6af3a0d",
       "href_key": "watsons|https://www.watsons.com.tw/promo-hair-2",
-      "img_rel": "images/watsons_16.jpg",
+      "img_rel": "images/watsons_10.jpg",
       "title": "民生用品髮類用品   右邊",
       "desc": "髮類商品 / 指定品牌滿$499 / 送$50 / （單筆不素贈。換購、買一送一等部分商品除外。 / PANTENE / CIELO / 宜若 / SAHOLEA",
       "date": "依官網公告",
@@ -674,14 +477,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/promo-hair-2",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "93035b511615c7ba",
       "href_key": "watsons|https://www.watsons.com.tw/promo-oral-1",
-      "img_rel": "images/watsons_17.jpg",
+      "img_rel": "images/watsons_11.jpg",
       "title": "口腔商品5大品牌",
       "desc": "口腔好禮三重送 / 牙刷任2件送 / 好來白桃花香 / 牙膏25g / 網路 / 限定 / 牙膏任2件送 / Ora2xSOUSOU",
       "date": "依官網公告",
@@ -690,14 +493,14 @@
       "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/promo-oral-1",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "b8466ff4dfb32023",
       "href_key": "watsons|https://www.watsons.com.tw/promo-new-1",
-      "img_rel": "images/watsons_18.jpg",
+      "img_rel": "images/watsons_12.jpg",
       "title": "新品大公開   A",
       "desc": "熱門新品 / 大公開！ / New Arrival / TSIO / HAIR RECDE / divnio / HAND / CREAM",
       "date": "依官網公告",
@@ -706,14 +509,14 @@
       "category": "精選活動",
       "href": "https://www.watsons.com.tw/promo-new-1",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "f64e44580911108a",
       "href_key": "watsons|https://www.watsons.com.tw/member-festival",
-      "img_rel": "images/watsons_19.jpg",
+      "img_rel": "images/watsons_13.jpg",
       "title": "超派寵粉祭  2",
       "desc": "Imeeer / OCis / 超派寵粉祭 / 最高回饋 / 等值會員點數 / 門市 / 限定 / 我買單",
       "date": "依官網公告",
@@ -722,14 +525,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/member-festival",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "6bbc56a6d556b7d4",
       "href_key": "watsons|https://www.watsons.com.tw/ecoupon",
-      "img_rel": "images/watsons_20.jpg",
+      "img_rel": "images/watsons_14.jpg",
       "title": "激省神券現領現折！o 首購禮 全站8折",
       "desc": "激省神券現領現折！o / 首購禮 / 全站8折 / 全站折價券 / 配送折價券 / 最高領 / 最高省 / $620",
       "date": "依官網公告",
@@ -738,14 +541,14 @@
       "category": "折扣優惠",
       "href": "https://www.watsons.com.tw/ecoupon",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "c012bc1627ffc38c",
       "href_key": "watsons|https://www.watsons.com.tw/promo-skinmask-o2o",
-      "img_rel": "images/watsons_21.jpg",
+      "img_rel": "images/watsons_15.jpg",
       "title": "醫美/護膚 身體保養/專櫃 送膜法券x3",
       "desc": "醫美/護膚 / 身體保養/專櫃 / 送膜法券x3 / （限實體門市兌換） / 小屈肌光膜法月 / 護膚/醫美 / 滿$5991 / 滿$999！",
       "date": "依官網公告",
@@ -754,14 +557,14 @@
       "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/promo-skinmask-o2o",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "cc7c4db1500d224d",
       "href_key": "watsons|https://www.watsons.com.tw/promo-1111-discount-3",
-      "img_rel": "images/watsons_22.jpg",
+      "img_rel": "images/watsons_16.jpg",
       "title": "P12 雙11加碼活動",
       "desc": "NutriPlus / 活沛多 / Kids Probiotic / 免童益生菌 / 小韭爆買節 / 返場搶膊 / 11/19-12/2 / 屈臣氏",
       "date": "2026/11/19 - 2026/12/2",
@@ -770,30 +573,14 @@
       "category": "精選活動",
       "href": "https://www.watsons.com.tw/promo-1111-discount-3",
       "is_new": false,
-      "first_seen": "2026-11-30"
-    },
-    {
-      "store": "watsons",
-      "storeName": "屈臣氏",
-      "sig": "92692cd96e6a2678",
-      "href_key": "watsons|https://www.watsons.com.tw/all-brands/list/153583/%E9%87%8E%E7%8D%B8%E5%9C%8B",
-      "img_rel": "images/watsons_23.jpg",
-      "title": "野獸國 11月開館慶 11.7-11.30玩具收藏館",
-      "desc": "野獸國 / 11月開館慶 / 11.7-11.30玩具收藏館 / 全館滿$1,000 / 現折$100 / 在同質面中",
-      "date": "2026/11/7 - 2026/11/30",
-      "dateNote": "屈臣氏最新活動",
-      "dateType": "dated",
-      "category": "折扣優惠",
-      "href": "https://www.watsons.com.tw/all-brands/list/153583/%E9%87%8E%E7%8D%B8%E5%9C%8B",
-      "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "604bfcfdafb459de",
       "href_key": "watsons|https://www.watsons.com.tw/ssebong-rama",
-      "img_rel": "images/watsons_24.jpg",
+      "img_rel": "images/watsons_17.jpg",
       "title": "Duck 躺羸學 SSEBONGRAMA",
       "desc": "Duck / 躺羸學 / SSEBONGRAMA / 躺平鴨系列商品加價溝中 / 2026/11/4-12/2 消費不限金額即可加購 / Wrrr / WHAT / THE",
       "date": "2026/11/4 - 2026/12/2",
@@ -802,14 +589,14 @@
       "category": "精選活動",
       "href": "https://www.watsons.com.tw/ssebong-rama",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "de72e9d725c8268e",
       "href_key": "watsons|https://www.watsons.com.tw/promo-imember-main-1",
-      "img_rel": "images/watsons_25.jpg",
+      "img_rel": "images/watsons_18.jpg",
       "title": "會員爆殺價",
       "desc": "會員驚爆價 / 經典凡士林 / 熱銷百萬瓶 / Vaseline / HEALNG Jncr® / mulegu Recommersea / $69 / Vaseline凡土林經典高純",
       "date": "依官網公告",
@@ -818,14 +605,14 @@
       "category": "精選活動",
       "href": "https://www.watsons.com.tw/promo-imember-main-1",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "9b281a10e3880b98",
       "href_key": "watsons|https://www.watsons.com.tw/lc/1056",
-      "img_rel": "images/watsons_26.jpg",
+      "img_rel": "images/watsons_19.jpg",
       "title": "屈臣氏言網/APP 預訂隱形眼鏡 滿$699糖",
       "desc": "屈臣氏言網/APP / 預訂隱形眼鏡 / 滿$699糖 / 博士倫瑞霖淨潔 / 多效保養液60ml / （單筆不累贈，數量有限，送完為止） / AONANCED / BAUSCN+LONE",
       "date": "依官網公告",
@@ -834,14 +621,14 @@
       "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/lc/1056",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "971d7590d278579c",
       "href_key": "watsons|https://www.watsons.com.tw/p/BP_328975",
-      "img_rel": "images/watsons_27.jpg",
+      "img_rel": "images/watsons_20.jpg",
       "title": "P12 孅見樂錠90錠",
       "desc": "NutriPlus / 活沛多 / REY / GOOD / LIFE / PLUS / MIN / 孅見樂錠90錠｜特價＄990",
       "date": "依官網公告",
@@ -850,14 +637,30 @@
       "category": "精選活動",
       "href": "https://www.watsons.com.tw/p/BP_328975",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
+    },
+    {
+      "store": "watsons",
+      "storeName": "屈臣氏",
+      "sig": "c3ec643e4e45c807",
+      "href_key": "watsons|https://7x4.asw.tw/wcm26P12",
+      "img_rel": "images/watsons_22.jpg",
+      "title": "12 7x4來店享",
+      "desc": "TUE / 週二 / 7x4會員來店享 / 丫美麗 / 商品2選1） / WED / 週三 / 1活力",
+      "date": "依官網公告",
+      "dateNote": "屈臣氏最新活動",
+      "dateType": "ongoing",
+      "category": "精選活動",
+      "href": "https://7x4.asw.tw/wcm26P12",
+      "is_new": false,
+      "first_seen": "2026-12-01"
     },
     {
       "store": "watsons",
       "storeName": "屈臣氏",
       "sig": "a4bf349fe5852d1b",
       "href_key": "watsons|https://www.watsons.com.tw/flagship-darlie",
-      "img_rel": "images/watsons_29.jpg",
+      "img_rel": "images/watsons_23.jpg",
       "title": "Y26 WS P12品牌月 官網 3 EC首頁px",
       "desc": "DARLIE / 好来 / 好來全系列商品 / 滿$299登錄（ / （新向後］ / 滿＄499 / 【新知後〉 / 好来全亮白品牌月個標有目）",
       "date": "依官網公告",
@@ -866,7 +669,7 @@
       "category": "滿額贈禮",
       "href": "https://www.watsons.com.tw/flagship-darlie",
       "is_new": false,
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-12-01"
     }
   ]
 }
