@@ -1902,5 +1902,53 @@
     "dateNote": "屈臣氏最新活動",
     "dateType": "ongoing",
     "category": "精選活動"
+  },
+  "3dbc1a5ecad02ab1": {
+    "title": "12/11▶12/13 康是美中 88五",
+    "desc": "12/11▶12/13 / 康是美中 / 88五 / 不限金額 / Xira 127o Ofi io marion o ple ase conaet our sfore pers / nformafion, piease Coniacf our Sfore personne / 部分商品不參與活動，",
+    "date": "2026/12/11 - 2026/12/13",
+    "dateNote": "短期快閃 / 即將截止",
+    "dateType": "urgent",
+    "category": "精選活動"
+  },
+  "8eedee1278e734f0": {
+    "title": "COZY ※きもさ内甘が話 I獨家推薦",
+    "desc": "線上買獨家 / COZY / ※きもさ内甘が話 / I獨家推薦 / DAZZLE YOUR / *** / 週五限定 / 狂享",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "c239d101cf1fa99e": {
+    "title": "12.2 年終感謝祭 網路",
+    "desc": "12.2 / 年終感謝祭 / 網路 / 12/11-12/13限定 / 不限金額85折 / 限定 / 週五限定 / 會員點數狂飆12倍",
+    "date": "2026/12/11 - 2026/12/13",
+    "dateNote": "短期快閃 / 即將截止",
+    "dateType": "urgent",
+    "category": "折扣優惠"
+  },
+  "73e956f0d35358e3": {
+    "title": "瘋搶日限定 熱銷保健品 85折",
+    "desc": "瘋搶日限定 / 熱銷保健品 / 85折 / 台灣01 / Super Fish oil / 85%濃按魚油 / 挺立 / burne",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
+  },
+  "e31b97ad5828b75c": {
+    "title": "醫美年未煥膚季 醫美/護膚 買一送一",
+    "desc": "醫美年未煥膚季 / 醫美/護膚 / 買一送一 / 同享優惠 / 滿$500 （ / 滿$1200 送 / $100 / （$50*2張）",
+    "date": "2026/12/3 - 2026/12/13",
+    "dateNote": "短期快閃 / 即將截止",
+    "dateType": "urgent",
+    "category": "折扣優惠"
+  },
+  "18f8a71995300d31": {
+    "title": "滿$500 $100 （$50*2張）",
+    "desc": "滿$500 / $100 / （$50*2張） / 冬季護膚推薦 / 醫美/護膚 / 買一送一 / 同享優惠 / 滿$1200！",
+    "date": "2026/12/3 - 2026/12/13",
+    "dateNote": "短期快閃 / 即將截止",
+    "dateType": "urgent",
+    "category": "折扣優惠"
   }
 }
