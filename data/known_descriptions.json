@@ -2054,5 +2054,93 @@
     "dateNote": "短期快閃 / 即將截止",
     "dateType": "urgent",
     "category": "折扣優惠"
+  },
+  "0815999ba10a000c": {
+    "title": "週週好給 挑戰超低價 網購",
+    "desc": "週週好給 / 挑戰超低價 / 網購 / 限定 / •康是美網購 / 直降 / 5折 / 3款任選",
+    "date": "依官網公告",
+    "dateNote": "康是美最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
+  },
+  "b616654cf52e63d0": {
+    "title": "擁抱情人節 20,000 點數劵",
+    "desc": "線上買獨家 / 擁抱情人節 / 20,000 / 點數劵 / 點我領劵 / 12/14 / 限定 / Farcent",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "2561e5679c38dbd4": {
+    "title": "WEBARE BEARS 打破保養停滯期！",
+    "desc": "WEBARE / BEARS / 打破保養停滯期！ / 神隊友助攻光滑細緻肌 / 2%水揚酸精華液118ml-30ml / 限時優惠＄1,080 / detwork （$26） / HOIC",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "3fa4bb30f32a450a": {
+    "title": "派對造型閃耀登場 精選髮類品牌滿$888 現折$100",
+    "desc": "派對造型閃耀登場 / 精選髮類品牌滿$888 / 現折$100 / （部分商品除外，不累折） / 網路 / 限定 / PANTENE / BLACKVERSE",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
+  },
+  "b3a7e1a76244123a": {
+    "title": "熱門新品 大公開！ Collagen",
+    "desc": "熱門新品 / 大公開！ / Collagen / Code / Mipor'abr Bod / 減壓深睡褲 / NEW僅虹T貨號",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "09e3113ebbff2035": {
+    "title": "營美年未煥膚季 醫美/護膚 買一送一",
+    "desc": "營美年未煥膚季 / 醫美/護膚 / 買一送一 / 同享優惠 / 滿$500 / 滿$1200 送 / $100 / （$50*2張）",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
+  },
+  "d63ee7f4b7448bc5": {
+    "title": "冬季護膚推薦 醫美/護膚 買一送一",
+    "desc": "冬季護膚推薦 / 醫美/護膚 / 買一送一 / 同享優惠 / 滿$500装 / 滿$1200送 / $100 / （$50*2張）",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
+  },
+  "eb744b09593851cb": {
+    "title": "GRWM！ CANMAKE 年未派對",
+    "desc": "GRWM！ / CANMAKE / 年未派對 / 彩妝季 / YUBICO / 在同面中一",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "bdbde3f1e7e423b9": {
+    "title": "活動日期：12/13~12/22 歲末美肌榜 熱銷保養大公開",
+    "desc": "活動日期：12/13~12/22 / 歲末美肌榜 / 熱銷保養大公開 / 獨家護膚/醫美品牌 / 滿$500 / 送$100 / SKIN / SKN HNW dva JCprogram collagen Qw\"體AU呢",
+    "date": "2026/12/13 - 2026/12/22",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "dated",
+    "category": "滿額贈禮"
+  },
+  "8d803b8e75183388": {
+    "title": "點數換騰會員點爆價 兌點享超值銅板換晴價！折抵300點=$1 門市",
+    "desc": "點數換騰會員點爆價 / 兌點享超值銅板換晴價！折抵300點=$1 / 門市 / 限定 / 屈臣時 / 蒂芬妮亞 / 面膜（單片） / A緊緻/B保濕/C光透/E修護",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
+  },
+  "7b0f1197b6b4b53e": {
+    "title": "watsons 青春有禮 學生限定優惠",
+    "desc": "屈臣氏 / watsons / 青春有禮 / 學生限定優惠 / 県折$50 / 即日起-2026/12/31 / 會員出示學生證 / 天天滿$500現折",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
   }
 }
