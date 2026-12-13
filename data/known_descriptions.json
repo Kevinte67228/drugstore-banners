@@ -2022,5 +2022,37 @@
     "dateNote": "屈臣氏最新活動",
     "dateType": "ongoing",
     "category": "精選活動"
+  },
+  "e0c5c70ce72771a0": {
+    "title": "週日限定 $120調 POYA coupon",
+    "desc": "線上買獨家 / 週日限定 / $120調 / POYA coupon / 滿額 1薇佳眼部按摩儀愛化 / 共3名 市價$1,580",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "滿額贈禮"
+  },
+  "80854145d77d7ed9": {
+    "title": "\\歲末/*12.02~0105★ 抽好禮 全船單筆滿$888",
+    "desc": "線上買獨家 / \\歲末/*12.02~0105★ / 抽好禮 / 全船單筆滿$888 / 薇佳 / 眼部按摩儀 / （市價＄1,580，共3名）",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "lottery",
+    "category": "抽獎活動"
+  },
+  "37812a2f2787f99e": {
+    "title": "寶雅 POYA BEAUTY STARS 年度之星",
+    "desc": "線上買獨家 / 寶雅 / POYA BEAUTY STARS / 年度之星 / 主題商品 / 滿＄999 / 贈15,000點 / 滿額 抽 薇佳 眼部按摩儀",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "lottery",
+    "category": "抽獎活動"
+  },
+  "708394ee770cb559": {
+    "title": "12.12 年終感謝祭 12/11-12/13限定",
+    "desc": "12.12 / 年終感謝祭 / 12/11-12/13限定 / 網路 / 不限金額85折 / 限定 / 週日限定 / 會員點數狂飆 ／倍",
+    "date": "2026/12/11 - 2026/12/13",
+    "dateNote": "短期快閃 / 即將截止",
+    "dateType": "urgent",
+    "category": "折扣優惠"
   }
 }
