@@ -2910,5 +2910,61 @@
     "dateNote": "屈臣氏最新活動",
     "dateType": "ongoing",
     "category": "折扣優惠"
+  },
+  "4e0552c4c73419a8": {
+    "title": "週週好給 挑戰超低價 網購",
+    "desc": "週週好給 / 挑戰超低價 / 網購 / 限定 / 中康是美網購 / 多色任選 / 直降 / 76折",
+    "date": "依官網公告",
+    "dateNote": "康是美最新活動",
+    "dateType": "ongoing",
+    "category": "折扣優惠"
+  },
+  "23bee656b952516e": {
+    "title": "職我 GURPRISS 轉運",
+    "desc": "線上買獨家 / 職我 / GURPRISS / 轉運 / 100% / 中獎機率 / 截截樂 / 有機會",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "2abd267456f4592b": {
+    "title": "NIVEA 充口粒各酵者乳成 滿額",
+    "desc": "線上買獨家 / NIVEA / 充口粒各酵者乳成 / 滿額 / 12/16 / 12/29 / 聖誕 / 心意清單",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "滿額贈禮"
+  },
+  "d65e4415334e3860": {
+    "title": "寶雅 POYA BEAUTY STARS 年度之星",
+    "desc": "線上買獨家 / 寶雅 / POYA BEAUTY STARS / 年度之星 / 主題商品 / 滿＄999 / 贈15,000點 / 滿額 抽 薇佳 眼部按摩儀",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "lottery",
+    "category": "抽獎活動"
+  },
+  "8ccd77d7d68ff23c": {
+    "title": "唯拉珠 WELLACE 專為肌膚結構設計",
+    "desc": "唯拉珠 / WELLACE / 專為肌膚結構設計 / 層層滲透 從根本調理膚質 / WELLAGE / 801 2C12/29 2401719 / WELLAGE / PDRN水光澎潤套裝",
+    "date": "依官網公告",
+    "dateNote": "寶雅最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
+  },
+  "c4ebd7d7414e6d01": {
+    "title": "醫美/護膚 加$1多1件 換瞒",
+    "desc": "12/25-1/18 / 醫美/護膚 / 加$1多1件 / 換瞒 / 同享優惠 / 買護唇膏/護手霜/身體乳 / 面膜/防曬/洗臉巾任2件 / 市值$99",
+    "date": "2026/12/25 - 2026/1/18",
+    "dateNote": "短期快閃 / 即將截止",
+    "dateType": "urgent",
+    "category": "精選活動"
+  },
+  "a97b2a89d0d2bf2f": {
+    "title": "天天會員來店享 超值好物多選一 門市",
+    "desc": "天天會員來店享 / 超值好物多選一 / 門市 / 限定 / $2 / Target Pro 美白淡斑精華 2ml / CeraVe C10煥亮修護精華 1.5ml / $10",
+    "date": "依官網公告",
+    "dateNote": "屈臣氏最新活動",
+    "dateType": "ongoing",
+    "category": "精選活動"
   }
 }
